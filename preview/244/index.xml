@@ -609,62 +609,6 @@ analysis tools for multicore SoC software development. Metrics leads the cloud-b
  
  
  
-&lt;div class="projects-box mb-5">
-
-&lt;div class="projects-box-col1">
- 
- 
- 
- 
- 
- &lt;a href="https://f4pga.org" target="_blank">
- 
- 
- 
- 
- &lt;img src="https://chipsalliance.org/preview/244/preview/244/images/projects/f4pga.svg" loading="lazy" alt="F4PGA">
- 
- 
- &lt;/a>
- 
-&lt;/div>
-
-&lt;div class="projects-box-col2">
- &lt;h3 class="mt-0">F4PGA&lt;/h3>
- &lt;p> Free and open source toolchain for FPGA devices &lt;/p>
-
- &lt;ul class="list-unstyled">
- &lt;li>Repositories:&lt;/li>
- &lt;ul class="list-unstyled mb-0 ms-5">
- 
- 
- 
- 
- 
- 
- &lt;li>&lt;i class="ph-git-branch">&lt;/i> &lt;a href="https://github.com/chipsalliance/f4pga" target="_blank">f4pga&lt;/a>&lt;/li>
- 
- &lt;/ul>
- &lt;li>&lt;i class="ph-clipboard-text">&lt;/i> &lt;a href="https://github.com/chipsalliance/f4pga/issues" target="_blank">Issue Tracker&lt;/a>&lt;/li>
- 
- 
- 
- 
- &lt;i class="ph-link">&lt;/i> &lt;a href="https://f4pga.org" target="_blank">Website&lt;/a>
- 
- 
- &lt;li>&lt;i class="ph-user-square">&lt;/i> &lt;a href="mailto:tmichalak@antmicro.com" target="_blank">Contact: Tomasz Michalak&lt;/a> (&lt;a href="https://github.com/tmichalak" target="_blank">GitHub&lt;/a>)&lt;/li>
- 
- &lt;/ul>
-&lt;/div>
-&lt;/div>
-
- 
- 
- 
- 
- 
- 
  
  
  
@@ -735,6 +679,68 @@ analysis tools for multicore SoC software development. Metrics leads the cloud-b
 &lt;/div>
 &lt;/div>
 
+ 
+ 
+ 
+ 
+ 
+ 
+&lt;div class="projects-box mb-5">
+
+&lt;div class="projects-box-col1">
+ 
+ 
+ 
+ 
+ 
+ &lt;a href="https://openprot.github.io/openprot/" target="_blank">
+ 
+ 
+ 
+ 
+ &lt;img src="https://chipsalliance.org/preview/244/preview/244/images/muted-logo.svg" loading="lazy" alt="Placeholder project logo">
+ 
+ 
+ &lt;/a>
+ 
+&lt;/div>
+
+&lt;div class="projects-box-col2">
+ &lt;h3 class="mt-0">OpenPRoT&lt;/h3>
+ &lt;p> OpenPRoT is a specification and an open-source implementation of a standards-based Platform Root of Trust firmware stack. &lt;/p>
+
+ &lt;ul class="list-unstyled">
+ &lt;li>Repositories:&lt;/li>
+ &lt;ul class="list-unstyled mb-0 ms-5">
+ 
+ 
+ 
+ 
+ 
+ 
+ &lt;li>&lt;i class="ph-git-branch">&lt;/i> &lt;a href="https://github.com/OpenPRoT" target="_blank">OpenPRoT&lt;/a>&lt;/li>
+ 
+ &lt;/ul>
+ &lt;li>&lt;i class="ph-clipboard-text">&lt;/i> &lt;a href="https://github.com/OpenPRoT/openprot/issues" target="_blank">Issue Tracker&lt;/a>&lt;/li>
+ 
+ 
+ 
+ 
+ &lt;i class="ph-link">&lt;/i> &lt;a href="https://openprot.github.io/openprot/" target="_blank">Website&lt;/a>
+ 
+ 
+ &lt;li>&lt;i class="ph-user-square">&lt;/i> &lt;a href="mailto:louis.ferraro@amd.com" target="_blank">Contact: Louis Ferraro&lt;/a> (&lt;a href="https://github.com/ferralCoder" target="_blank">GitHub&lt;/a>)&lt;/li>
+ 
+ &lt;/ul>
+&lt;/div>
+&lt;/div>
+
+ 
+ 
+ 
+ 
+ 
+ 
  
  
  
