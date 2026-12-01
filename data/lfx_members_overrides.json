@@ -1,0 +1,23 @@
+{
+  "_readme": [
+    "Site-only tweaks for /about/members/. Read by scripts/sync-members.mjs, which merges them with LFX data into data/lfx_members.json (never edit that file by hand). Fix real company details in LFX instead where possible, so the site always gets the latest logo and name.",
+    "overrides: keyed by LFX organization ID (the \"id\" in data/lfx_members.json). Each entry may set any of: \"name\" (display name / logo alt text), \"url\" (logo link), \"logo\" (a file in static/images/members/, e.g. \"amd.svg\", used instead of the LFX logo), \"hide\": true (leave the member off the page). Fields you leave out come from LFX.",
+    "manual: organizations shown on the page that are not LFX members. Each needs \"name\", \"level\" (platinum, gold, silver, auditor or associate), \"url\" and \"logo\" (a file in static/images/members/).",
+    "Members that opted out of public listing in LFX are not returned by the API and cannot be shown. Membership level always comes from LFX.",
+    "After editing, run: node scripts/sync-members.mjs"
+  ],
+  "overrides": {
+    "001Kc000002Tb1XIAS": {
+      "name": "openqquantify",
+      "hide": true
+    }
+  },
+  "manual": [
+    {
+      "name": "OpenRoad",
+      "level": "associate",
+      "url": "https://theopenroadproject.org/",
+      "logo": "openroad.png"
+    }
+  ]
+}

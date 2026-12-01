@@ -1,0 +1,58 @@
+# Daily sync of /about/members/ from LFX. Opens (or updates) a single PR on
+# the automation/sync-members branch when anything changed. See README.md.
+name: Sync members from LFX
+
+on:
+  schedule:
+    - cron: "0 5 * * *" # daily, 05:00 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sync-members
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      # PRs opened with the default GITHUB_TOKEN don't trigger other workflows,
+      # so the PR would get no build or preview. A GitHub App token does.
+      - name: Get GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Sync members from LFX
+        run: node scripts/sync-members.mjs
+        env:
+          SYNC_SUMMARY_FILE: ${{ runner.temp }}/members-summary.md
+
+      - name: Open or update pull request
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          branch: automation/sync-members
+          delete-branch: true
+          add-paths: |
+            data/lfx_members.json
+            static/images/members/lfx/**
+          commit-message: Update members from LFX
+          title: Update members from LFX
+          body-path: ${{ runner.temp }}/members-summary.md
+          labels: members
+          assignees: bensternthal

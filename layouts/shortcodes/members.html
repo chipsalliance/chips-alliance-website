@@ -1,90 +1,20 @@
-{{ if (eq .Params.level "platinum") }}
-<div class="members-listing container text-center mb-5 mt-5">
-  <h3>Platinum Members</h3>
+{{/*
+  Member logos for one level, e.g. {{< members level="gold" >}}.
+  Data comes from data/lfx_members.json, synced daily from LFX by
+  scripts/sync-members.mjs. (The Governing Board is in data/board.yaml.)
+*/}}
+{{ $level := .Get "level" }}
+{{ if in (slice "platinum" "gold" "silver" "auditor" "associate") $level }}
+<div class="members-listing members-{{ $level }} container text-center mb-5 mt-5">
+  <h3>{{ title $level }} Members</h3>
 
-  {{ with .Site.Data.members }}
-  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4">
-    {{ range sort ( where .members "level" "platinum" ) "name" }}
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 {{ cond (eq $level "platinum") "row-cols-lg-4" "row-cols-lg-5" }}">
+    {{ range sort ( where site.Data.lfx_members.members "level" $level ) "name" }}
     <div class="col my-auto">
-      {{ $image := printf "%s%s" "images/members/" .image }}
-      <a href="{{ .url }}" target="_blank"><img alt="{{ .name }} logo" src="{{ relURL $image }}"></a>
+      <a href="{{ .url }}" target="_blank"><img alt="{{ .name }} logo" src="{{ relURL .logo }}"></a>
     </div>
     {{ end }}
   </div>
-  {{ end }}
 
 </div>
-
-{{ else if (eq .Params.level "gold") }}
-
-<div class="members-listing container text-center mb-5 mt-5">
-  <h3>Gold Members</h3>
-
-  {{ with .Site.Data.members }}
-  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
-    {{ range sort ( where .members "level" "gold" ) "name" }}
-    <div class="col my-auto">
-      {{ $image := printf "%s%s" "images/members/" .image }}
-      <a href="{{ .url }}" target="_blank"><img alt="{{ .name }} logo" src="{{ relURL $image }}"></a>
-    </div>
-    {{ end }}
-  </div>
-  {{ end }}
-
-</div>
-
-{{ else if (eq .Params.level "silver") }}
-
-<div class="members-listing container text-center mb-5 mt-5">
-  <h3>Silver Members</h3>
-
-  {{ with .Site.Data.members }}
-  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
-    {{ range sort ( where .members "level" "silver" ) "name" }}
-    <div class="col my-auto">
-      {{ $image := printf "%s%s" "images/members/" .image }}
-      <a href="{{ .url }}" target="_blank"><img alt="{{ .name }} logo" src="{{ relURL $image }}"></a>
-    </div>
-    {{ end }}
-  </div>
-  {{ end }}
-
-</div>
-
-{{ else if (eq .Params.level "auditor") }}
-
-<div class="members-listing container text-center mb-5 mt-5">
-  <h3>Auditor Members</h3>
-
-  {{ with .Site.Data.members }}
-  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
-    {{ range sort ( where .members "level" "auditor" ) "name" }}
-    <div class="col my-auto">
-      {{ $image := printf "%s%s" "images/members/" .image }}
-      <a href="{{ .url }}" target="_blank"><img alt="{{ .name }} logo" src="{{ relURL $image }}"></a>
-    </div>
-    {{ end }}
-  </div>
-  {{ end }}
-
-</div>
-
-{{ else if (eq .Params.level "associate") }}
-
-<div class="members-listing container text-center mb-5 mt-5">
-  <h3>Associate Members</h3>
-
-  {{ with .Site.Data.members }}
-  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
-    {{ range sort ( where .members "level" "associate" ) "name" }}
-    <div class="col my-auto">
-      {{ $image := printf "%s%s" "images/members/" .image }}
-      <a href="{{ .url }}" target="_blank"><img alt="{{ .name }} logo" src="{{ relURL $image }}"></a>
-    </div>
-    {{ end }}
-  </div>
-  {{ end }}
-
-</div>
-
 {{ end }}

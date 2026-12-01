@@ -1,0 +1,34 @@
+# Governing Board, shown on /about/governance/ (layouts/shortcodes/gov-board.html).
+# Edit by hand. Photos: static/images/team/<board-rep-name-urlized>.jpg
+#
+# The member logos on /about/members/ are NOT set here: they are synced daily
+# from LFX into data/lfx_members.json (see README.md, "Members Page").
+members:
+  - name: AMD
+    level: platinum
+    board_rep: Prabhu Jayanna
+  - name: Antmicro
+    level: platinum
+    board_rep: Peter Gielda
+  - name: Google
+    level: platinum
+    board_rep: Matt Cockrell
+    role: Governing Board Chair
+  - name: Microsoft
+    level: platinum
+    board_rep: Bryan Kelly
+  - name: VeriSilicon
+    level: platinum
+    board_rep: Wayne Dai
+  - name: Qualcomm
+    level: platinum
+    board_rep: Lu Dai
+  - name: ISCAS
+    level: gold
+    board_rep: Hongbin Zhang
+  - name: UC San Diego
+    level: associate
+    board_rep: Andrew Kahng
+  - name: AMI US Holdings Inc
+    level: silver
+    board_rep: Stefano Righi
