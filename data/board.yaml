@@ -23,6 +23,9 @@ members:
   - name: Qualcomm
     level: platinum
     board_rep: Lu Dai
+  - name: SiFive
+    level: platinum
+    board_rep: Megan Wachs
   - name: ISCAS
     level: gold
     board_rep: Hongbin Zhang
