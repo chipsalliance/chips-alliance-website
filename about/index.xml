@@ -51,335 +51,270 @@
 &lt;a href="../../join/" class="btn btn-primary btn-sm"> Become a Member &lt;/a>
 &lt;/p>
 
-&lt;div class="members-listing container text-center mb-5 mt-5">
+
+
+&lt;div class="members-listing members-platinum container text-center mb-5 mt-5">
  &lt;h3>Platinum Members&lt;/h3>
 
- 
  &lt;div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4">
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.amd.com/en" target="_blank">&lt;img alt="AMD logo" src="https://chipsalliance.org/images/members/amd.svg">&lt;/a>
+ &lt;a href="https://amd.com" target="_blank">&lt;img alt="Advanced Micro Devices (AMD) logo" src="https://chipsalliance.org/images/members/lfx/advanced-micro-devices-amd.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://antmicro.com/" target="_blank">&lt;img alt="Antmicro logo" src="https://chipsalliance.org/images/members/antmicro.png">&lt;/a>
+ &lt;a href="https://antmicro.com" target="_blank">&lt;img alt="Antmicro logo" src="https://chipsalliance.org/images/members/lfx/antmicro.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://google.com/" target="_blank">&lt;img alt="Google logo" src="https://chipsalliance.org/images/members/google.png">&lt;/a>
+ &lt;a href="https://google.com" target="_blank">&lt;img alt="Google LLC logo" src="https://chipsalliance.org/images/members/lfx/google-llc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.microsoft.com/en-us/?ql=4" target="_blank">&lt;img alt="Microsoft logo" src="https://chipsalliance.org/images/members/microsoft.svg">&lt;/a>
+ &lt;a href="https://microsoft.com" target="_blank">&lt;img alt="Microsoft Corporation logo" src="https://chipsalliance.org/images/members/lfx/microsoft-corporation.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.qualcomm.com/" target="_blank">&lt;img alt="Qualcomm logo" src="https://chipsalliance.org/images/members/qualcomm-inc.svg">&lt;/a>
+ &lt;a href="https://qualcomm.com" target="_blank">&lt;img alt="Qualcomm Technologies, Inc. logo" src="https://chipsalliance.org/images/members/lfx/qualcomm-technologies-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.sifive.com/" target="_blank">&lt;img alt="SiFive logo" src="https://chipsalliance.org/images/members/sifive.png">&lt;/a>
+ &lt;a href="https://sifive.com" target="_blank">&lt;img alt="SiFive logo" src="https://chipsalliance.org/images/members/lfx/sifive.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://verisilicon.com/" target="_blank">&lt;img alt="VeriSilicon logo" src="https://chipsalliance.org/images/members/verisilicon.png">&lt;/a>
+ &lt;a href="https://verisilicon.com" target="_blank">&lt;img alt="VeriSilicon, Inc. logo" src="https://chipsalliance.org/images/members/lfx/verisilicon-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;/div>
- 
 
 &lt;/div>
 
 
 
 
-&lt;div class="members-listing container text-center mb-5 mt-5">
+
+&lt;div class="members-listing members-gold container text-center mb-5 mt-5">
  &lt;h3>Gold Members&lt;/h3>
 
- 
  &lt;div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.iscas.ac.cn/" target="_blank">&lt;img alt="ISCAS logo" src="https://chipsalliance.org/images/members/iscas.png">&lt;/a>
+ &lt;a href="https://iscas.ac.cn" target="_blank">&lt;img alt="Institute of Software Chinese Academy of Sciences logo" src="https://chipsalliance.org/images/members/lfx/institute-of-software-chinese-academy-of-sciences.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.marvell.com/" target="_blank">&lt;img alt="Marvell logo" src="https://chipsalliance.org/images/members/marvell.svg">&lt;/a>
+ &lt;a href="https://marvell.com" target="_blank">&lt;img alt="Marvell Technology, Inc. logo" src="https://chipsalliance.org/images/members/lfx/marvell-technology-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;/div>
- 
 
 &lt;/div>
 
 
 
 
-&lt;div class="members-listing container text-center mb-5 mt-5">
+
+&lt;div class="members-listing members-silver container text-center mb-5 mt-5">
  &lt;h3>Silver Members&lt;/h3>
 
- 
  &lt;div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.ami.com/" target="_blank">&lt;img alt="AMI US Holdings Inc logo" src="https://chipsalliance.org/images/members/american-megatrendsinternational-llc.svg">&lt;/a>
+ &lt;a href="https://ami.com" target="_blank">&lt;img alt="AMI US Holding Inc. logo" src="https://chipsalliance.org/images/members/lfx/ami-us-holding-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.cisco.com/" target="_blank">&lt;img alt="Cisco Systems logo" src="https://chipsalliance.org/images/members/cisco-systems-inc.svg">&lt;/a>
+ &lt;a href="https://cisco.com" target="_blank">&lt;img alt="Cisco Systems, Inc. logo" src="https://chipsalliance.org/images/members/lfx/cisco-systems-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://delosdata.com/" target="_blank">&lt;img alt="Delos Data logo" src="https://chipsalliance.org/images/members/delos-data.svg">&lt;/a>
+ &lt;a href="https://futurewei.com" target="_blank">&lt;img alt="Futurewei Technologies, Inc. logo" src="https://chipsalliance.org/images/members/lfx/futurewei-technologies-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.etri.re.kr/eng/main/main.etri" target="_blank">&lt;img alt="Electronic and Telecommunications Research Institute logo" src="https://chipsalliance.org/images/members/ETRI.png">&lt;/a>
+ &lt;a href="https://intel.com" target="_blank">&lt;img alt="Intel Corporation logo" src="https://chipsalliance.org/images/members/lfx/intel-corporation.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.futurewei.com/" target="_blank">&lt;img alt="Futurewei logo" src="https://chipsalliance.org/images/members/futurewei-tech.png">&lt;/a>
+ &lt;a href="https://microchip.com" target="_blank">&lt;img alt="Microchip Technology Inc. logo" src="https://chipsalliance.org/images/members/lfx/microchip-technology-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://intel.com/" target="_blank">&lt;img alt="Intel logo" src="https://chipsalliance.org/images/members/intel.png">&lt;/a>
+ &lt;a href="https://nvidia.com" target="_blank">&lt;img alt="NVIDIA Corporation logo" src="https://chipsalliance.org/images/members/lfx/nvidia-corporation.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.microchip.com/" target="_blank">&lt;img alt="Microchip logo" src="https://chipsalliance.org/images/members/microchip.svg">&lt;/a>
+ &lt;a href="https://sandisk.com" target="_blank">&lt;img alt="SanDisk Technologies, Inc. logo" src="https://chipsalliance.org/images/members/lfx/sandisk-technologies-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.nvidia.com/en-us/" target="_blank">&lt;img alt="Nvidia logo" src="https://chipsalliance.org/images/members/nvidia.jpg">&lt;/a>
+ &lt;a href="https://synopsys.com" target="_blank">&lt;img alt="Synopsys, Inc logo" src="https://chipsalliance.org/images/members/lfx/synopsys-inc.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.sandisk.com/" target="_blank">&lt;img alt="SanDisk Corporation logo" src="https://chipsalliance.org/images/members/sandiskcorporation.svg">&lt;/a>
- &lt;/div>
- 
- &lt;div class="col my-auto">
- 
- &lt;a href="https://www.synopsys.com/" target="_blank">&lt;img alt="Synopsys logo" src="https://chipsalliance.org/images/members/synopsys.svg">&lt;/a>
- &lt;/div>
- 
- &lt;div class="col my-auto">
- 
- &lt;a href="https://www.westerndigital.com/" target="_blank">&lt;img alt="Western Digital logo" src="https://chipsalliance.org/images/members/western-digital.svg">&lt;/a>
+ &lt;a href="https://westerndigital.com" target="_blank">&lt;img alt="Western Digital Corporation logo" src="https://chipsalliance.org/images/members/lfx/western-digital-corporation.svg">&lt;/a>
  &lt;/div>
  
  &lt;/div>
- 
 
 &lt;/div>
 
 
 
 
-&lt;div class="members-listing container text-center mb-5 mt-5">
+
+&lt;div class="members-listing members-auditor container text-center mb-5 mt-5">
  &lt;h3>Auditor Members&lt;/h3>
 
- 
  &lt;div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://innogritcorp.com/" target="_blank">&lt;img alt="Innogrit Corporation logo" src="https://chipsalliance.org/images/members/innogrit-corporation.svg">&lt;/a>
+ &lt;a href="https://innogritcorp.com" target="_blank">&lt;img alt="innogrit Corporation logo" src="https://chipsalliance.org/images/members/lfx/innogrit-corporation.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://qinvicta.com/" target="_blank">&lt;img alt="Qinvicta logo" src="https://chipsalliance.org/images/members/qinvicta.svg">&lt;/a>
- &lt;/div>
- 
- &lt;div class="col my-auto">
- 
- &lt;a href="https://rambus.com/" target="_blank">&lt;img alt="Rambus, Inc logo" src="https://chipsalliance.org/images/members/rambus.svg">&lt;/a>
- &lt;/div>
- 
- &lt;div class="col my-auto">
- 
- &lt;a href="https://www.siliconmotion.com/" target="_blank">&lt;img alt="Silicon Motion logo" src="https://chipsalliance.org/images/members/siliconmotion.svg">&lt;/a>
+ &lt;a href="https://qinvicta.com" target="_blank">&lt;img alt="Qinvicta logo" src="https://chipsalliance.org/images/members/lfx/qinvicta.svg">&lt;/a>
  &lt;/div>
  
  &lt;/div>
- 
 
 &lt;/div>
 
 
 
 
-&lt;div class="members-listing container text-center mb-5 mt-5">
+
+&lt;div class="members-listing members-associate container text-center mb-5 mt-5">
  &lt;h3>Associate Members&lt;/h3>
 
- 
  &lt;div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://asu.edu/" target="_blank">&lt;img alt="ASU logo" src="https://chipsalliance.org/images/members/arizona-state-u.svg">&lt;/a>
+ &lt;a href="https://nebrija.es" target="_blank">&lt;img alt="Antonio de Nebrija University logo" src="https://chipsalliance.org/images/members/lfx/antonio-de-nebrija-university.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.berkeley.edu/admissions/" target="_blank">&lt;img alt="Berkeley logo" src="https://chipsalliance.org/images/members/ucberkeley.svg">&lt;/a>
+ &lt;a href="https://asu.edu" target="_blank">&lt;img alt="Arizona State University logo" src="https://chipsalliance.org/images/members/lfx/arizona-state-university.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.byu.edu/" target="_blank">&lt;img alt="BYU logo" src="https://chipsalliance.org/images/members/byu.svg">&lt;/a>
+ &lt;a href="https://byu.edu" target="_blank">&lt;img alt="Brigham Young University logo" src="https://chipsalliance.org/images/members/lfx/brigham-young-university.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.columbia.edu/" target="_blank">&lt;img alt="Columbia University logo" src="https://chipsalliance.org/images/members/columbia.svg">&lt;/a>
+ &lt;a href="https://columbia.edu" target="_blank">&lt;img alt="Columbia University logo" src="https://chipsalliance.org/images/members/lfx/columbia-university.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://drexel.edu/" target="_blank">&lt;img alt="Drexel University logo" src="https://chipsalliance.org/images/members/drexel-university.svg">&lt;/a>
+ &lt;a href="https://drexel.edu" target="_blank">&lt;img alt="Drexel University logo" src="https://chipsalliance.org/images/members/lfx/drexel-university.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.hm.edu/" target="_blank">&lt;img alt="Hochschule logo" src="https://chipsalliance.org/images/members/hochschule.png">&lt;/a>
+ &lt;a href="https://ihp-microelectronics.com" target="_blank">&lt;img alt="IHP logo" src="https://chipsalliance.org/images/members/lfx/ihp.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.ihp-microelectronics.com/" target="_blank">&lt;img alt="IHP logo" src="https://chipsalliance.org/images/members/ihp.svg">&lt;/a>
+ &lt;a href="https://iitm.ac.in" target="_blank">&lt;img alt="IIT Madras logo" src="https://chipsalliance.org/images/members/lfx/iit-madras.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.iitm.ac.in/" target="_blank">&lt;img alt="IIT logo" src="https://chipsalliance.org/images/members/iit.png">&lt;/a>
+ &lt;a href="https://diku.dk" target="_blank">&lt;img alt="Københavns Universitet logo" src="https://chipsalliance.org/images/members/lfx/kobenhavns-universitet.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.ku.dk/" target="_blank">&lt;img alt="Københavns Universitet logo" src="https://chipsalliance.org/images/members/kobenhavns.svg">&lt;/a>
+ &lt;a href="https://klh.edu.in" target="_blank">&lt;img alt="Koneru Lakshmaiah Education Foundation, Bowrampet, Hyderabad logo" src="https://chipsalliance.org/images/members/lfx/koneru-lakshmaiah-education-foundation-bowrampet-hyderabad.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://nebrija.es/" target="_blank">&lt;img alt="Nebrija logo" src="https://chipsalliance.org/images/members/universidad-nebrija.png">&lt;/a>
+ &lt;a href="https://uit.edu/merluit" target="_blank">&lt;img alt="MicroElectronics Research Lab logo" src="https://chipsalliance.org/images/members/lfx/microelectronics-research-lab.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.nydesign.org/" target="_blank">&lt;img alt="NYDesign logo" src="https://chipsalliance.org/images/members/NYDesign.png">&lt;/a>
+ &lt;a href="https://hm.edu" target="_blank">&lt;img alt="Munich University of Applied Sciences logo" src="https://chipsalliance.org/images/members/lfx/munich-university-of-applied-sciences.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://openpowerfoundation.org/" target="_blank">&lt;img alt="OpenPOWER Foundation logo" src="https://chipsalliance.org/images/members/OpenPower.jpg">&lt;/a>
+ &lt;a href="https://nydesign.org" target="_blank">&lt;img alt="NYDesign logo" src="https://chipsalliance.org/images/members/lfx/nydesign.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
+ &lt;a href="https://openpowerfoundation.org" target="_blank">&lt;img alt="OpenPOWER Foundation logo" src="https://chipsalliance.org/images/members/lfx/openpower-foundation.svg">&lt;/a>
+ &lt;/div>
  
+ &lt;div class="col my-auto">
  &lt;a href="https://theopenroadproject.org/" target="_blank">&lt;img alt="OpenRoad logo" src="https://chipsalliance.org/images/members/openroad.png">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.opensusi.org/" target="_blank">&lt;img alt="OpenSUSI logo" src="https://chipsalliance.org/images/members/opensusi.svg">&lt;/a>
+ &lt;a href="https://opensusi.org" target="_blank">&lt;img alt="OpenSUSI logo" src="https://chipsalliance.org/images/members/lfx/opensusi.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://rioslab.org/" target="_blank">&lt;img alt="Rios logo" src="https://chipsalliance.org/images/members/rios.png">&lt;/a>
+ &lt;a href="https://regents.umich.edu" target="_blank">&lt;img alt="Regents of the University of Michigan logo" src="https://chipsalliance.org/images/members/lfx/regents-of-the-university-of-michigan.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://riscv.org/" target="_blank">&lt;img alt="RISC-V logo" src="https://chipsalliance.org/images/members/risc-v.svg">&lt;/a>
+ &lt;a href="https://rioslab.org" target="_blank">&lt;img alt="RIOS logo" src="https://chipsalliance.org/images/members/lfx/rios.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://engineering.stanford.edu/" target="_blank">&lt;img alt="Stanford Engineering logo" src="https://chipsalliance.org/images/members/stanford-eng.png">&lt;/a>
+ &lt;a href="https://riscv.org" target="_blank">&lt;img alt="RISC-V International logo" src="https://chipsalliance.org/images/members/lfx/risc-v-international.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.dtu.dk/" target="_blank">&lt;img alt="Technical University of Denmark logo" src="https://chipsalliance.org/images/members/techincal-u-of-denmark.svg">&lt;/a>
+ &lt;a href="https://silicon-austria-labs.com" target="_blank">&lt;img alt="Silicon Austria Labs GmbH logo" src="https://chipsalliance.org/images/members/lfx/silicon-austria-labs-gmbh.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://ucsd.edu/" target="_blank">&lt;img alt="UC San Diego logo" src="https://chipsalliance.org/images/members/uc-san-diego.png">&lt;/a>
+ &lt;a href="https://stanford.edu" target="_blank">&lt;img alt="Stanford University logo" src="https://chipsalliance.org/images/members/lfx/stanford-university.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.ucsc.edu/" target="_blank">&lt;img alt="UC Santa Cruz logo" src="https://chipsalliance.org/images/members/uc-santa-cruz.png">&lt;/a>
+ &lt;a href="https://dtu.dk" target="_blank">&lt;img alt="Technical University of Denmark logo" src="https://chipsalliance.org/images/members/lfx/technical-university-of-denmark.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.uit.edu/" target="_blank">&lt;img alt="UIT logo" src="https://chipsalliance.org/images/members/uit-merl.png">&lt;/a>
+ &lt;a href="https://ucsd.edu" target="_blank">&lt;img alt="UC San Diego logo" src="https://chipsalliance.org/images/members/lfx/uc-san-diego.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://kg.ac.rs/" target="_blank">&lt;img alt="University de Kragujevac logo" src="https://chipsalliance.org/images/members/university-kragujevac.png">&lt;/a>
+ &lt;a href="https://ufersa.edu.br" target="_blank">&lt;img alt="Universidade Federal Rural do Semi-Árido - Ufersa logo" src="https://chipsalliance.org/images/members/lfx/universidade-federal-rural-do-semi-arido-ufersa.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.hawaii.edu/" target="_blank">&lt;img alt="University of Hawaii logo" src="https://chipsalliance.org/images/members/university-of-hawaii-system.svg">&lt;/a>
+ &lt;a href="https://berkeley.edu" target="_blank">&lt;img alt="University of California, Berkeley logo" src="https://chipsalliance.org/images/members/lfx/university-of-california-berkeley.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.manchester.ac.uk/" target="_blank">&lt;img alt="University of Manchester logo" src="https://chipsalliance.org/images/members/university-of-manchester.png">&lt;/a>
+ &lt;a href="https://ee.hawaii.edu" target="_blank">&lt;img alt="University of Hawaii logo" src="https://chipsalliance.org/images/members/lfx/university-of-hawaii.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://micl.engin.umich.edu/" target="_blank">&lt;img alt="University of Michigan logo" src="https://chipsalliance.org/images/members/university-of-michigan.png">&lt;/a>
+ &lt;a href="https://kg.ac.rs" target="_blank">&lt;img alt="University Of Kragujevac logo" src="https://chipsalliance.org/images/members/lfx/university-of-kragujevac.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://umn.edu/" target="_blank">&lt;img alt="University of Minnesota logo" src="https://chipsalliance.org/images/members/university-of-minnesota.png">&lt;/a>
+ &lt;a href="https://manchester.ac.uk" target="_blank">&lt;img alt="University of Manchester logo" src="https://chipsalliance.org/images/members/lfx/university-of-manchester.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.unb.ca/" target="_blank">&lt;img alt="University of New Brunswick logo" src="https://chipsalliance.org/images/members/unb.png">&lt;/a>
+ &lt;a href="https://twin-cities.umn.edu" target="_blank">&lt;img alt="University of Minnesota logo" src="https://chipsalliance.org/images/members/lfx/university-of-minnesota.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
- 
- &lt;a href="https://www.utoronto.ca/" target="_blank">&lt;img alt="University of Toronto logo" src="https://chipsalliance.org/images/members/university-of-toronto.png">&lt;/a>
+ &lt;a href="https://unb.ca" target="_blank">&lt;img alt="University of New Brunswick logo" src="https://chipsalliance.org/images/members/lfx/university-of-new-brunswick.svg">&lt;/a>
  &lt;/div>
  
  &lt;div class="col my-auto">
+ &lt;a href="https://utoronto.ca" target="_blank">&lt;img alt="University of Toronto logo" src="https://chipsalliance.org/images/members/lfx/university-of-toronto.svg">&lt;/a>
+ &lt;/div>
  
- &lt;a href="https://yale.edu/" target="_blank">&lt;img alt="Yale University logo" src="https://chipsalliance.org/images/members/yale-university.png">&lt;/a>
+ &lt;div class="col my-auto">
+ &lt;a href="https://yale.edu" target="_blank">&lt;img alt="Yale University logo" src="https://chipsalliance.org/images/members/lfx/yale-university.svg">&lt;/a>
  &lt;/div>
  
  &lt;/div>
- 
 
 &lt;/div></description></item><item><title>Who We Are</title><link>https://chipsalliance.org/about/who-we-are/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://chipsalliance.org/about/who-we-are/</guid><description>&lt;p>The CHIPS Alliance leverages common hardware development efforts by developing IP blocks that can be broadly used, such as RISC-V cores and neural network accelerator cores. We recognize that verification contributions benefit all who participate in the project, and prioritize joint resources for design verification.&lt;/p>
 &lt;p>The scope of the Project includes hardware and software design and development under an open source (Apache v2) license:&lt;/p>
