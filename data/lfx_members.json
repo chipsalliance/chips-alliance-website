@@ -1,0 +1,361 @@
+{
+  "members": [
+    {
+      "id": "0014100000TdzbyAAB",
+      "name": "Advanced Micro Devices (AMD)",
+      "level": "platinum",
+      "url": "https://amd.com",
+      "logo": "images/members/lfx/advanced-micro-devices-amd.svg"
+    },
+    {
+      "id": "0014100001nS4ZqAAK",
+      "name": "Antmicro",
+      "level": "platinum",
+      "url": "https://antmicro.com",
+      "logo": "images/members/lfx/antmicro.svg"
+    },
+    {
+      "id": "0014100000Te02DAAR",
+      "name": "Google LLC",
+      "level": "platinum",
+      "url": "https://google.com",
+      "logo": "images/members/lfx/google-llc.svg"
+    },
+    {
+      "id": "0014100000Te0OKAAZ",
+      "name": "Microsoft Corporation",
+      "level": "platinum",
+      "url": "https://microsoft.com",
+      "logo": "images/members/lfx/microsoft-corporation.svg"
+    },
+    {
+      "id": "0014100000Te2PpAAJ",
+      "name": "Qualcomm Technologies, Inc.",
+      "level": "platinum",
+      "url": "https://qualcomm.com",
+      "logo": "images/members/lfx/qualcomm-technologies-inc.svg"
+    },
+    {
+      "id": "0014100001RTKtGAAX",
+      "name": "SiFive",
+      "level": "platinum",
+      "url": "https://sifive.com",
+      "logo": "images/members/lfx/sifive.svg"
+    },
+    {
+      "id": "0014100000Te2l7AAB",
+      "name": "VeriSilicon, Inc.",
+      "level": "platinum",
+      "url": "https://verisilicon.com",
+      "logo": "images/members/lfx/verisilicon-inc.svg"
+    },
+    {
+      "id": "0012M000029Hi7BQAS",
+      "name": "Institute of Software Chinese Academy of Sciences",
+      "level": "gold",
+      "url": "https://iscas.ac.cn",
+      "logo": "images/members/lfx/institute-of-software-chinese-academy-of-sciences.svg"
+    },
+    {
+      "id": "0014100000Te0MgAAJ",
+      "name": "Marvell Technology, Inc.",
+      "level": "gold",
+      "url": "https://marvell.com",
+      "logo": "images/members/lfx/marvell-technology-inc.svg"
+    },
+    {
+      "id": "0012M00002rS3SqQAK",
+      "name": "AMI US Holding Inc.",
+      "level": "silver",
+      "url": "https://ami.com",
+      "logo": "images/members/lfx/ami-us-holding-inc.svg"
+    },
+    {
+      "id": "0014100000TdzttAAB",
+      "name": "Cisco Systems, Inc.",
+      "level": "silver",
+      "url": "https://cisco.com",
+      "logo": "images/members/lfx/cisco-systems-inc.svg"
+    },
+    {
+      "id": "0014100000Te1mpAAB",
+      "name": "Futurewei Technologies, Inc.",
+      "level": "silver",
+      "url": "https://futurewei.com",
+      "logo": "images/members/lfx/futurewei-technologies-inc.svg"
+    },
+    {
+      "id": "0014100000TdzA7AAJ",
+      "name": "Intel Corporation",
+      "level": "silver",
+      "url": "https://intel.com",
+      "logo": "images/members/lfx/intel-corporation.svg"
+    },
+    {
+      "id": "0014100000Te2B0AAJ",
+      "name": "Microchip Technology Inc.",
+      "level": "silver",
+      "url": "https://microchip.com",
+      "logo": "images/members/lfx/microchip-technology-inc.svg"
+    },
+    {
+      "id": "0014100000Te0Y3AAJ",
+      "name": "NVIDIA Corporation",
+      "level": "silver",
+      "url": "https://nvidia.com",
+      "logo": "images/members/lfx/nvidia-corporation.svg"
+    },
+    {
+      "id": "0014100000Te2SOAAZ",
+      "name": "SanDisk Technologies, Inc.",
+      "level": "silver",
+      "url": "https://sandisk.com",
+      "logo": "images/members/lfx/sandisk-technologies-inc.svg"
+    },
+    {
+      "id": "0014100000Te0mhAAB",
+      "name": "Synopsys, Inc",
+      "level": "silver",
+      "url": "https://synopsys.com",
+      "logo": "images/members/lfx/synopsys-inc.svg"
+    },
+    {
+      "id": "0014100000TdzACAAZ",
+      "name": "Western Digital Corporation",
+      "level": "silver",
+      "url": "https://westerndigital.com",
+      "logo": "images/members/lfx/western-digital-corporation.svg"
+    },
+    {
+      "id": "0012M00002LerGgQAJ",
+      "name": "innogrit Corporation",
+      "level": "auditor",
+      "url": "https://innogritcorp.com",
+      "logo": "images/members/lfx/innogrit-corporation.svg"
+    },
+    {
+      "id": "001QP00001PfvgCYAR",
+      "name": "Qinvicta",
+      "level": "auditor",
+      "url": "https://qinvicta.com",
+      "logo": "images/members/lfx/qinvicta.svg"
+    },
+    {
+      "id": "0012M00002LhRHQQA3",
+      "name": "Antonio de Nebrija University",
+      "level": "associate",
+      "url": "https://nebrija.es",
+      "logo": "images/members/lfx/antonio-de-nebrija-university.svg"
+    },
+    {
+      "id": "0014100000TdzZ4AAJ",
+      "name": "Arizona State University",
+      "level": "associate",
+      "url": "https://asu.edu",
+      "logo": "images/members/lfx/arizona-state-university.svg"
+    },
+    {
+      "id": "0014100000TdzdNAAR",
+      "name": "Brigham Young University",
+      "level": "associate",
+      "url": "https://byu.edu",
+      "logo": "images/members/lfx/brigham-young-university.svg"
+    },
+    {
+      "id": "0014100000TdzvTAAR",
+      "name": "Columbia University",
+      "level": "associate",
+      "url": "https://columbia.edu",
+      "logo": "images/members/lfx/columbia-university.svg"
+    },
+    {
+      "id": "001QP00000bqoEqYAI",
+      "name": "Drexel University",
+      "level": "associate",
+      "url": "https://drexel.edu",
+      "logo": "images/members/lfx/drexel-university.svg"
+    },
+    {
+      "id": "0012M00002rRn2gQAC",
+      "name": "IHP",
+      "level": "associate",
+      "url": "https://ihp-microelectronics.com",
+      "logo": "images/members/lfx/ihp.svg"
+    },
+    {
+      "id": "0012M000027la0BQAQ",
+      "name": "IIT Madras",
+      "level": "associate",
+      "url": "https://iitm.ac.in",
+      "logo": "images/members/lfx/iit-madras.svg"
+    },
+    {
+      "id": "001Kc000002Se0RIAS",
+      "name": "Københavns Universitet",
+      "level": "associate",
+      "url": "https://diku.dk",
+      "logo": "images/members/lfx/kobenhavns-universitet.svg"
+    },
+    {
+      "id": "001QP00000LSLAKYA5",
+      "name": "Koneru Lakshmaiah Education Foundation, Bowrampet, Hyderabad",
+      "level": "associate",
+      "url": "https://klh.edu.in",
+      "logo": "images/members/lfx/koneru-lakshmaiah-education-foundation-bowrampet-hyderabad.svg"
+    },
+    {
+      "id": "0012M00002JFdHZQA1",
+      "name": "MicroElectronics Research Lab",
+      "level": "associate",
+      "url": "https://uit.edu/merluit",
+      "logo": "images/members/lfx/microelectronics-research-lab.svg"
+    },
+    {
+      "id": "0012M00002CTZDTQA5",
+      "name": "Munich University of Applied Sciences",
+      "level": "associate",
+      "url": "https://hm.edu",
+      "logo": "images/members/lfx/munich-university-of-applied-sciences.svg"
+    },
+    {
+      "id": "0012M00002rdOORQA2",
+      "name": "NYDesign",
+      "level": "associate",
+      "url": "https://nydesign.org",
+      "logo": "images/members/lfx/nydesign.svg"
+    },
+    {
+      "id": "0014100001iC1RwAAK",
+      "name": "OpenPOWER Foundation",
+      "level": "associate",
+      "url": "https://openpowerfoundation.org",
+      "logo": "images/members/lfx/openpower-foundation.svg"
+    },
+    {
+      "id": null,
+      "name": "OpenRoad",
+      "level": "associate",
+      "url": "https://theopenroadproject.org/",
+      "logo": "images/members/openroad.png"
+    },
+    {
+      "id": "001QP00000Cu7JFYAZ",
+      "name": "OpenSUSI",
+      "level": "associate",
+      "url": "https://opensusi.org",
+      "logo": "images/members/lfx/opensusi.svg"
+    },
+    {
+      "id": "0012M00002V7Ps3QAF",
+      "name": "Regents of the University of Michigan",
+      "level": "associate",
+      "url": "https://regents.umich.edu",
+      "logo": "images/members/lfx/regents-of-the-university-of-michigan.svg"
+    },
+    {
+      "id": "0012M00002LNrETQA1",
+      "name": "RIOS",
+      "level": "associate",
+      "url": "https://rioslab.org",
+      "logo": "images/members/lfx/rios.svg"
+    },
+    {
+      "id": "0012M000022koPXQAY",
+      "name": "RISC-V International",
+      "level": "associate",
+      "url": "https://riscv.org",
+      "logo": "images/members/lfx/risc-v-international.svg"
+    },
+    {
+      "id": "0012M00002V70orQAB",
+      "name": "Silicon Austria Labs GmbH",
+      "level": "associate",
+      "url": "https://silicon-austria-labs.com",
+      "logo": "images/members/lfx/silicon-austria-labs-gmbh.svg"
+    },
+    {
+      "id": "0014100001ukrypAAA",
+      "name": "Stanford University",
+      "level": "associate",
+      "url": "https://stanford.edu",
+      "logo": "images/members/lfx/stanford-university.svg"
+    },
+    {
+      "id": "0012M00002RPrAKQA1",
+      "name": "Technical University of Denmark",
+      "level": "associate",
+      "url": "https://dtu.dk",
+      "logo": "images/members/lfx/technical-university-of-denmark.svg"
+    },
+    {
+      "id": "0014100000Te0q3AAB",
+      "name": "UC San Diego",
+      "level": "associate",
+      "url": "https://ucsd.edu",
+      "logo": "images/members/lfx/uc-san-diego.svg"
+    },
+    {
+      "id": "0012M00002amKwNQAU",
+      "name": "Universidade Federal Rural do Semi-Árido - Ufersa",
+      "level": "associate",
+      "url": "https://ufersa.edu.br",
+      "logo": "images/members/lfx/universidade-federal-rural-do-semi-arido-ufersa.svg"
+    },
+    {
+      "id": "0014100000Te0q0AAB",
+      "name": "University of California, Berkeley",
+      "level": "associate",
+      "url": "https://berkeley.edu",
+      "logo": "images/members/lfx/university-of-california-berkeley.svg"
+    },
+    {
+      "id": "0012M00002rRGJLQA4",
+      "name": "University of Hawaii",
+      "level": "associate",
+      "url": "https://ee.hawaii.edu",
+      "logo": "images/members/lfx/university-of-hawaii.svg"
+    },
+    {
+      "id": "0012M00002PckxrQAB",
+      "name": "University Of Kragujevac",
+      "level": "associate",
+      "url": "https://kg.ac.rs",
+      "logo": "images/members/lfx/university-of-kragujevac.svg"
+    },
+    {
+      "id": "0012M00002Pa0AeQAJ",
+      "name": "University of Manchester",
+      "level": "associate",
+      "url": "https://manchester.ac.uk",
+      "logo": "images/members/lfx/university-of-manchester.svg"
+    },
+    {
+      "id": "0012M00002KBudrQAD",
+      "name": "University of Minnesota",
+      "level": "associate",
+      "url": "https://twin-cities.umn.edu",
+      "logo": "images/members/lfx/university-of-minnesota.svg"
+    },
+    {
+      "id": "0014100000Te0rTAAR",
+      "name": "University of New Brunswick",
+      "level": "associate",
+      "url": "https://unb.ca",
+      "logo": "images/members/lfx/university-of-new-brunswick.svg"
+    },
+    {
+      "id": "0014100000Te0sEAAR",
+      "name": "University of Toronto",
+      "level": "associate",
+      "url": "https://utoronto.ca",
+      "logo": "images/members/lfx/university-of-toronto.svg"
+    },
+    {
+      "id": "0014100000Te0wYAAR",
+      "name": "Yale University",
+      "level": "associate",
+      "url": "https://yale.edu",
+      "logo": "images/members/lfx/yale-university.svg"
+    }
+  ]
+}
