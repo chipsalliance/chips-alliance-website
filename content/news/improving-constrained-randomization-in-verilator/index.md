@@ -4,7 +4,7 @@ title: Improving constrained randomization in Verilator with near-uniform result
 categories:
   - Blog
 author: 
-images: ['news/'/improving-constrained-randomization-in-verilator/1_improvements-to-constrained-randomization-in-Verilator--blog-sm.png']
+images: ['news/improving-constrained-randomization-in-verilator/1_improvements-to-constrained-randomization-in-Verilator--blog-sm.png']
 aliases: ['/blog/2026/12/14/improving-constrained-randomization-in-verilator/']
 tags: [verilator]
 ---
