@@ -52,16 +52,7 @@ Subset creation is handled by an XOR hash function, which is asserted over the b
 
 To illustrate that, we can show the full effect on eight values, with ```b0 XOR b2 = 0``` as the first equation and ```b1 XOR b2 = 1``` as the second:
 
-| value | b2 b1 b0 | after b0 XOR b2 = 0 | after b1 XOR b2 = 1 |
-|-------|----------|---------------------|---------------------|
-| 0     | 000      | ✓                   | X                   |
-| 1     | 001      | X                   |                     |
-| 2     | 010      | ✓                   | ✓                   |
-| 3     | 011      | X                   |                     |
-| 4     | 100      | X                   |                     |
-| 5     | 101      | ✓                   | ✓                   |
-| 6     | 110      | X                   |                     |
-| 7     | 111      | ✓                   | X                   |
+![table](table.png)
 
 After initially starting with 8 values, we see that 4 pass the first equation, and out of those, 2 pass the second one. The 2 of the 4 that pass the second XOR equation depend on which bits each equation covers, and what target value it is fixed to.    
 
